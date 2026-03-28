@@ -1,0 +1,20 @@
+# Generated dataset
+massive_traffic_data.csv
+
+# Build outputs
+*.exe
+*.out
+*.obj
+*.o
+*.pdb
+*.ilk
+*.lib
+*.exp
+
+# CUDA / compiler artifacts
+*.ptx
+*.cubin
+
+# Editor / local folders
+.dist/
+.vscode/
